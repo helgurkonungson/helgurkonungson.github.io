@@ -72,3 +72,5 @@ If you see a mistake in a source or think a coefficient is off, I'd genuinely li
 ---
 
 *Oleg Tsarkov, founder of [PlayAnalytic](https://playanalytic.ru/en/). This page is a methodology note; it contains no offer and no guarantee of results.*
+
+More working notes with code and templates: [control groups, experiments, payment funnels, data checks](/notes/).

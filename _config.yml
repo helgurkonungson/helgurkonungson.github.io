@@ -1,4 +1,9 @@
 title: Oleg Tsarkov
 description: Notes on analytics, data teams and measuring their value
+url: https://helgurkonungson.github.io
 theme: minima
 author: Oleg Tsarkov
+header_pages:
+  - notes.md
+plugins:
+  - jekyll-sitemap
